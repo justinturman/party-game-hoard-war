@@ -1,0 +1,12 @@
+{
+  "id": "hoard-wars",
+  "name": "Hoard Wars",
+  "category": "Party Games",
+  "description": "Race around the arena, grab items and carry them back to your base. Watch out for yoinks!",
+  "summary": "Each player has an emoji avatar and a round base at the edge of the arena. Scattered over the field are items: carry one at a time back to your base. When every item is home, the player with the most points wins. Now and then a yoink magnet 🧲 appears: whoever grabs it starts Yoink Mode for 30 seconds, when you can steal items from other bases and from players who are carrying. Beware of bombs 💣, heavy things and golden treasures. Players can join and leave at any time, and the game needs at least two players.",
+  "thumbnail": "thumbnail.jpg",
+  "color": "#7b1fa2",
+  "openJoin": true,
+  "minJoined": 2,
+  "help": "Goal: bring more items to your base than anyone else.\n\nMove with the joystick. You pick items up by walking over them and drop them off by walking into your own round base. You can carry one item at a time. Tap Drop to put an item down anywhere.\n\nItems:\n• Normal items are worth 1 point.\n• 🏆💎👑 golden treasures are worth 3.\n• 🛋️📺 heavy things are worth 2 but slow you down.\n• 💣 bombs are worth 1, but explode if you hold one for 7 seconds and stun you!\n• ⚡ gives you a speed boost.\n\n🧲 Yoink Mode: grab the magnet and for 30 seconds everyone can take items from other players' bases and from players who are carrying. Items that were just dropped off or snatched are safe for 2 seconds.\n\nThe game ends when every item is in a base (during Yoink Mode, when one player holds them all). Players can join and leave at any time. If a player leaves, the items in their base are scattered over the field. With fewer than two players the game waits for a second one."
+}
