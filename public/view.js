@@ -1,4 +1,4 @@
-// Hoard Wars screens. The big screen (and "TV view") shows the arena on a canvas.
+// Hoard War screens. The big screen (and "TV view") shows the arena on a canvas.
 // A player's phone is a controller: a joystick, a Drop button and a few status lines.
 // The phone works out its own walking (shared rules in physics.js) and reports its
 // position to the server a few times a second; the server checks it and decides what happened.

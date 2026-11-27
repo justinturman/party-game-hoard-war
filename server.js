@@ -452,7 +452,7 @@ function interact(G, id, now) {
 
 // ---- The game ----
 export const game = {
-  name: 'hoard-wars',
+  name: 'hoard-war',
   minPlayers: 20,
   maxPlayers: 20,
 
